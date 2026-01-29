@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+log_note_delete_reason.access_log_note_delete_reason,access_log_note_delete_reason,log_note_delete_reason.model_log_note_delete_reason,base.group_user,1,1,1,1
+log_note_delete_reason.access_log_note_delete_reason_wizard,access_log_note_delete_reason_wizard,log_note_delete_reason.model_log_note_delete_reason_wizard,base.group_user,1,1,1,1

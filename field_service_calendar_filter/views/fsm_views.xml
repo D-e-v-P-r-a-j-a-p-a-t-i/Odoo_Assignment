@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="project_task_view_calendar_fsm_inherit" model="ir.ui.view">
+        <field name="name">project.task.calendar.fsm.inherit</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="industry_fsm.project_task_view_calendar_fsm"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_ids']" position="replace">
+                <field name="user_ids"
+                       string="Assigned To"
+                       filters="1"
+                       write_model="task.filters"
+                       write_field="assignee_id"
+                       filter_field="assignee_checked"
+                       avatar_field="avatar_128"
+
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

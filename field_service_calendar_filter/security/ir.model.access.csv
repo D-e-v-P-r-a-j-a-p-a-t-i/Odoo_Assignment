@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+field_service_calendar_filter.access_task_filters,access_task_filters,field_service_calendar_filter.model_task_filters,base.group_user,1,1,1,1
